@@ -1,0 +1,3 @@
+Microsoft Excel / Power Query
+DB Browser for SQLite
+Power BI Desktop
