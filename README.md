@@ -32,3 +32,5 @@ npci-upi-reliability-analytics/
 ## Project Development Roadmap & Build Log
 ​Day 1: Initialized repository with .gitignore, requirements.txt, and project overview in README.md.
 ​Day 2: Uploaded data/raw and data/cleaned NPCI UPI datasets and documented ecosystem baseline metrics (89.08% approval rate, 10.61% BD, 0.31% TD).
+- **Day 3:** Built `sql/npci_upi.db` and `sql/ecosystem_reliability.sql` for volume-weighted ecosystem reliability calculations.
+
