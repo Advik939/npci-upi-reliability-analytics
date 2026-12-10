@@ -4,9 +4,10 @@ An end-to-end data analytics project evaluating UPI transaction reliability, Tec
 
 ---
 
-## Executive Findings & Key Metrics (Baseline)
+## Executive Findings & Key Metrics
 - **Volume-Weighted Ecosystem Approval Rate:** `89.08%` across the analyzed UPI transaction window (computed using volume-weighted aggregations rather than unweighted row averages).
 - **Business vs. Technical Declines:** Business Declines (`BD`) account for `10.61%` (customer-side friction such as insufficient funds, wrong PIN, or daily limits), whereas Technical Declines (`TD`) stand at `0.31%` (bank/switch-side infrastructure failures).
+- **Debit-Reversal SLA Compliance:** Overall SLA compliance stands at `89.28%`, with top-performing banks such as HDFC Bank and Axis Bank achieving `98%+` compliance.
 
 ---
 
@@ -23,14 +24,7 @@ npci-upi-reliability-analytics/
 ├── .gitignore
 ├── requirements.txt
 ├── README.md
-└── data/
-    ├── raw/       # Official monthly NPCI UPI Excel datasets
-    └── cleaned/   # Standardized datasets ready for SQL & Power BI
-
-
-
-## Project Development Roadmap & Build Log
-​Day 1: Initialized repository with .gitignore, requirements.txt, and project overview in README.md.
-​Day 2: Uploaded data/raw and data/cleaned NPCI UPI datasets and documented ecosystem baseline metrics (89.08% approval rate, 10.61% BD, 0.31% TD).
-- **Day 3:** Built `sql/npci_upi.db` and `sql/ecosystem_reliability.sql` for volume-weighted ecosystem reliability calculations.
-
+├── data/
+│   ├── raw/       # Official monthly NPCI UPI Excel datasets
+│   └── cleaned/   # Standardized datasets ready for SQL & Power BI
+└── sql/           # SQLite database and analytical SQL queries
